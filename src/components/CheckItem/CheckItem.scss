@@ -1,0 +1,14 @@
+.check-item {
+  width: 800px;
+  border: 2px solid teal;
+  padding: 10px;
+  display: flex;
+  column-gap: 20px;
+  align-items: start;
+
+  &__buttons {
+    display: flex;
+    column-gap: 10px;
+  }
+
+}

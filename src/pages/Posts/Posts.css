@@ -1,0 +1,44 @@
+.app {
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  row-gap: 20px;
+  padding: 20px 0;
+  width: 800px;
+  margin-inline: auto;
+}
+
+.app__header {
+  display: grid;
+  row-gap: 10px;
+  width: 800px;
+  justify-content: center;
+}
+
+.app__search {
+  display: flex;
+  column-gap: 10px;
+}
+
+.app__loader {
+  display: flex;
+  justify-content: center;
+  padding-block: 100px;
+}
+
+.app__pages {
+  display: flex;
+  column-gap: 10px;
+}
+
+.app__link {
+  cursor: pointer;
+  padding: 10px;
+  border: 1px solid teal;
+}
+
+.app__link-current {
+  cursor: pointer;
+  padding: 10px;
+  border: 2px solid orange;
+}
